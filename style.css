@@ -73,7 +73,7 @@ body {
 .bank-section {
     margin-bottom: 30px;
     text-align: left;
-    padding-left: 15%; /* Трішки зміщуємо текст до центру, як на скриншоті */
+    padding-left: 15%;
 }
 
 .bank-section h2 {
@@ -92,21 +92,21 @@ body {
 .links-container {
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 12px;
     margin-top: 25px;
 }
 
-/* Стиль великих кнопок */
+/* Стиль кнопок-посилань (чуть менші) */
 .link-btn {
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #bceae7; /* Світліший бірюзовий колір для кнопок */
+    background-color: #bceae7;
     color: #000000;
     text-decoration: none;
-    padding: 16px;
-    border-radius: 12px;
-    font-size: 16px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 15px;
     font-weight: 500;
     position: relative;
     transition: background-color 0.2s ease, transform 0.1s ease;
@@ -124,8 +124,50 @@ body {
 /* Іконки всередині кнопок (притиснуті ліворуч) */
 .link-btn .icon {
     position: absolute;
-    left: 25px;
-    font-size: 18px;
+    left: 20px;
+    font-size: 16px;
+}
+
+/* Кнопки для копіювання тексту (менші та з чорним текстом) */
+.binance {
+    padding: 8px 14px;
+    font-size: 14px;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: #000000;
+    background-color: #bceae7;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    word-break: break-all;
+    margin-bottom: 8px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.binance:hover { 
+    background-color: #a4dedb;
+}
+
+.binance:active {
+    transform: scale(0.97);
+}
+
+.binance.copied {
+    background-color: #7ac7c3;
+}
+
+/* Цитата в самому низу */
+.fund-quote {
+    margin-top: 35px;
+    padding: 14px 18px;
+    border-left: 4px solid #2b6b68;
+    background-color: rgba(255, 255, 255, 0.25);
+    border-radius: 0 8px 8px 0;
+    text-align: left;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #000000;
 }
 
 /* Адаптивність під малі екрани телефонів */
@@ -136,21 +178,4 @@ body {
     .link-btn .icon {
         left: 15px;
     }
-}
-.binance{
-      padding: 12px 24px;
-      font-size: 16px;
-      font-family: sans-serif;
-      color: #ffffff;
-      background-color: #2563eb;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-      transition: background-color 0.2s, transform 0.1s;
-}
-.binance:hover { 
-    background-color: #1d4ed8;
-}
-.binance:active {
-    transform: scale(0.97);
 }

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Олег Риган — Збір коштів</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <main class="card-container">
+        <!-- Аватар -->
+        <div class="avatar-container">
+            <img src="oleg.jpg" alt="Олег Риган" class="avatar">
+        </div>
+
+        <!-- Ім'я та опис -->
+        <h1 class="name">Олег Риган</h1>
+        <p class="description">
+            М'язова дистрофія Дюшена — генетичне захворювання, що характеризується швидким прогресуванням м'язової дистрофії. Призводить до повної втрати здатності рухатися та в підсумку до смерті.
+        </p>
+
+        <!-- Ціль збору -->
+        <section class="target-block">
+            <p class="target-title">Збір коштів на препарат Elevidys</p>
+            <p class="target-amount">$ 2.901.907</p>
+        </section>
+
+        <!-- Основні рахунки -->
+        <section class="bank-section">
+
+            <p>Отримувач: Ryhan Olha</p>
+        </section>
+
+        <section class="bank-section">
+            <h2>Дані для поповнення рахунків у Монобанку:</h2>
+            <p class="copy-row">
+                <span>₴</span>
+                <button class="copy-btn" type="button" data-copy="4441111000804140" onclick="copyButtonText(this)">4441 1110 0080 4140</button>
+            </p>
+            <p class="copy-row">
+                <span>$</span>
+                <button class="copy-btn" type="button" data-copy="4141114485101172" onclick="copyButtonText(this)">4141 1144 8510 1172</button>
+            </p>
+            <p class="copy-row">
+                <span>€</span>
+                <button class="copy-btn" type="button" data-copy="4141114493411977" onclick="copyButtonText(this)">4141 1144 9341 1977</button>
+            </p>
+        </section>
+
+        <section class="bank-section">
+            <h2>Картка ПриватБанку:</h2>
+            <p class="copy-row">
+                <span>₴</span>
+                <button class="copy-btn" type="button" data-copy="4149497506204660" onclick="copyButtonText(this)">4149 4975 0620 4660</button>
+            </p>
+        </section>
+
+        <!-- Кнопки-посилання -->
+        <nav class="links-container">
+            <a href="https://send.monobank.ua/jar/71qGnvNH9e" class="link-btn" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-download icon"></i> Банка Монобанк
+            </a>
+            <a href="https://send.monobank.ua/jar/53wBS6g3t8" class="link-btn" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-download icon"></i> Банка від блогерів
+            </a>
+            <a href="https://www.instagram.com/help.oleh.ryhan.dmd?utm_source=qr&igsh=MTBwNHYxaXNmZGEybg==" class="link-btn" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-instagram icon"></i> Наш Instagram
+            </a>
+            <a href="https://www.facebook.com/share/18aK1RRrki/" class="link-btn" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-facebook-f icon"></i> Наш Facebook
+            </a>
+            <a href="https://www.tiktok.com/@help.oleh.ryhan.dmd.2?_r=1&_t=ZS-9Bwnq6ZICYx" class="link-btn" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-tiktok icon"></i> Наш TikTok
+            </a>
+            <a href="https://www.gofundme.com/f/help-save-a-7yearold-boy-with-duchenne-muscular-dystrophy" class="link-btn" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-heart icon"></i> gofundme.com
+            </a>
+            <button class="copy-btn copy-btn--full" type="button" data-copy="rigaholy8@gmail.com" onclick="copyButtonText(this)">
+                <i class="fa-brands fa-paypal icon"></i> PayPal: rigaholy8@gmail.com
+            </button>
+        </nav>
+
+        <!-- 1. UAH -->
+        <h3 class="section-title">1. БО «БФ Олежика Риган» (UAH)</h3>
+        <section class="bank-section">
+            <p class="copy-row">
+                <span>ЄДРПОУ:</span>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">46340762</button>
+            </p>
+            <p class="copy-row">
+                <span>Рахунок отримувача:</span>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">UA483220010000026006700019118</button>
+            </p>
+            <p>Акціонерне товариство «УНІВЕРСАЛ БАНК»</p>
+            <p class="copy-row">
+                <span>МФО:</span>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">322001</button>
+            </p>
+            <p class="copy-row">
+                <span>ЄДРПОУ банку:</span>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">21133352</button>
+            </p>
+        </section>
+
+        <!-- 2. EUR -->
+        <h3 class="section-title">2. Євровий рахунок БФ Олежика (EUR)</h3>
+        <section class="bank-section">
+            <p><strong>Назва компанії / Company Name:</strong><br>БО БФ ОЛЕЖИКА РИГАН</p>
+
+            <p class="field-label"><strong>IBAN Code:</strong></p>
+            <button class="copy-btn" type="button" onclick="copyButtonText(this)">UA503052990000026004043620844</button>
+
+            <p><strong>Назва банку / Name of the bank:</strong><br>
+            JSC CB "PRIVATBANK", 1D HRUSHEVSKOHO STR., KYIV, 01001, UKRAINE</p>
+
+            <p class="field-label"><strong>SWIFT code банку / Bank SWIFT Code:</strong></p>
+            <button class="copy-btn" type="button" onclick="copyButtonText(this)">PBANUA2X</button>
+
+            <p><strong>Адреса компанії / Company address:</strong><br>
+            89412, УКРАЇНА, ОБЛ. ЗАКАРПАТСЬКА, Р-Н. УЖГОРОДСЬКИЙ, С. ОНОКІВЦІ, ВУЛ. ПРОЕКТНА, Б. 30</p>
+
+            <hr class="divider">
+
+            <h3>Банки-кореспонденти / Correspondent banks</h3>
+            <p class="hint-text">Оберіть один із варіантів / Choose one option:</p>
+
+            <div class="correspondent-block">
+                <p><strong>Commerzbank AG, Frankfurt am Main, Germany</strong></p>
+                <p>Рахунок у банку-кореспонденті / Account in the correspondent bank:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">400886700401</button>
+                <p>SWIFT Code банку-кореспондента / SWIFT Code:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">COBADEFF</button>
+            </div>
+
+            <div class="correspondent-block">
+                <p><strong>J.P.MORGAN AG, FRANKFURT AM MAIN, GERMANY</strong></p>
+                <p>Рахунок у банку-кореспонденті / Account in the correspondent bank:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">6231605145</button>
+                <p>SWIFT Code банку-кореспондента / SWIFT Code:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">CHASDEFX</button>
+            </div>
+
+            <div class="correspondent-block">
+                <p><strong>THE BANK OF NEW YORK MELLON, FRANKFURT AM MAIN</strong></p>
+                <p>Рахунок у банку-кореспонденті / Account in the correspondent bank:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">5184099710</button>
+                <p>IBAN банку-кореспондента / Correspondent bank IBAN:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">DE39503303005184099710</button>
+                <p>SWIFT Code банку-кореспондента / SWIFT Code:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">IRVTDEFX</button>
+            </div>
+
+            <div class="correspondent-block">
+                <p><strong>CITIBANK EUROPE PLC</strong></p>
+                <p>Рахунок у банку-кореспонденті / Account in the correspondent bank:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">0042997188</button>
+                <p>IBAN банку-кореспондента / Correspondent bank IBAN:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">IE96CITI99005142997188</button>
+                <p>SWIFT Code банку-кореспондента / SWIFT Code:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">CITIIE2X</button>
+            </div>
+        </section>
+
+        <!-- 3. USD -->
+        <h3 class="section-title">3. Доларовий рахунок БФ Олежика (USD)</h3>
+        <section class="bank-section">
+            <p><strong>Назва компанії / Company Name:</strong><br>БО БФ ОЛЕЖИКА РИГАН</p>
+
+            <p class="field-label"><strong>IBAN Code:</strong></p>
+            <button class="copy-btn" type="button" onclick="copyButtonText(this)">UA273052990000026009043613425</button>
+
+            <p><strong>Назва банку / Name of the bank:</strong><br>
+            JSC CB "PRIVATBANK", 1D HRUSHEVSKOHO STR., KYIV, 01001, UKRAINE</p>
+
+            <p class="field-label"><strong>SWIFT code банку / Bank SWIFT Code:</strong></p>
+            <button class="copy-btn" type="button" onclick="copyButtonText(this)">PBANUA2X</button>
+
+            <p><strong>Адреса компанії / Company address:</strong><br>
+            89412, УКРАЇНА, ОБЛ. ЗАКАРПАТСЬКА, Р-Н. УЖГОРОДСЬКИЙ, С. ОНОКІВЦІ, ВУЛ. ПРОЕКТНА, Б. 30</p>
+
+            <hr class="divider">
+
+            <h3>Банки-кореспонденти / Correspondent banks</h3>
+            <p class="hint-text">Оберіть один із варіантів / Choose one option:</p>
+
+            <div class="correspondent-block">
+                <p><strong>JP Morgan Chase Bank, New York, USA</strong></p>
+                <p>Рахунок у банку-кореспонденті / Account in the correspondent bank:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">001-1-000080</button>
+                <p>SWIFT Code банку-кореспондента / SWIFT Code:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">CHASUS33</button>
+            </div>
+
+            <div class="correspondent-block">
+                <p><strong>The Bank of New York Mellon, New York, USA</strong></p>
+                <p>Рахунок у банку-кореспонденті / Account in the correspondent bank:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">890-0085-754</button>
+                <p>SWIFT Code банку-кореспондента / SWIFT Code:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">IRVTUS3N</button>
+            </div>
+
+            <div class="correspondent-block">
+                <p><strong>Citibank N.A., NEW YORK, USA</strong></p>
+                <p>Рахунок у банку-кореспонденті / Account in the correspondent bank:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">36445343</button>
+                <p>SWIFT Code банку-кореспондента / SWIFT Code:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">CITIUS33</button>
+            </div>
+        </section>
+
+        <!-- 4. CZK -->
+        <h3 class="section-title">4. Чеський рахунок БФ Олежика (CZK)</h3>
+        <section class="bank-section">
+            <p><strong>Назва компанії / Company Name:</strong><br>БО БФ ОЛЕЖИКА РИГАН</p>
+
+            <p class="field-label"><strong>IBAN Code:</strong></p>
+            <button class="copy-btn" type="button" onclick="copyButtonText(this)">UA953052990000026003043614345</button>
+
+            <p><strong>Назва банку / Name of the bank:</strong><br>
+            JSC CB "PRIVATBANK", 1D HRUSHEVSKOHO STR., KYIV, 01001, UKRAINE</p>
+
+            <p class="field-label"><strong>SWIFT code банку / Bank SWIFT Code:</strong></p>
+            <button class="copy-btn" type="button" onclick="copyButtonText(this)">PBANUA2X</button>
+
+            <p><strong>Адреса компанії / Company address:</strong><br>
+            89412, УКРАЇНА, ОБЛ. ЗАКАРПАТСЬКА, Р-Н. УЖГОРОДСЬКИЙ, С. ОНОКІВЦІ, ВУЛ. ПРОЕКТНА, Б. 30</p>
+
+            <hr class="divider">
+
+            <h3>Банки-кореспонденти / Correspondent banks</h3>
+
+            <div class="correspondent-block">
+                <p><strong>Банк-кореспондент / Correspondent bank:</strong><br>CITIBANK EUROPE PLC</p>
+                <p><strong>Банк-посередник / Intermediary bank:</strong><br>Citibank Prague</p>
+                <p>Рахунок у банку-кореспонденті / Account in the correspondent bank:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">0042998192</button>
+                <p>IBAN банку-кореспондента / Correspondent bank IBAN:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">IE51CITI99005142998192</button>
+                <p>SWIFT Code банку-кореспондента / SWIFT Code:</p>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">CITIIE2X</button>
+            </div>
+        </section>
+
+        <!-- Криптовалюта -->
+        <h3 class="section-title">Криптовалюта</h3>
+        <section class="bank-section crypto-section">
+            <p class="field-label"><strong>USDT</strong></p>
+            <button class="copy-btn" type="button" onclick="copyButtonText(this)">UQBVqCdDVacTWdhLpb3Dh5wsLxqsBHmhDkNxA-2R</button>
+
+            <p class="field-label"><strong>Ethereum</strong></p>
+            <button class="copy-btn" type="button" onclick="copyButtonText(this)">0x39c3c2ded9812cB607b138Dff6698d263253Bd81</button>
+
+            <p class="field-label"><strong>Bitcoin</strong></p>
+            <button class="copy-btn" type="button" onclick="copyButtonText(this)">bc1pl0qz86mcprtjljnkqgjy705qsxakwdntx5xt65fdyeeyysssszvqal4qnz</button>
+        </section>
+        <section class="bank-section">
+            <h2>Дані для поповнення рахунків у ПриватБанку:</h2>
+            <p><strong>БО БФ ОЛЕЖИКА РИГАН</strong></p>
+            <p class="copy-row">
+                <span>Код отримувача:</span>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">46340762</button>
+            </p>
+            <p class="copy-row">
+                <span>Рахунок отримувача:</span>
+                <button class="copy-btn" type="button" onclick="copyButtonText(this)">UA573052990000026001023611757</button>
+            </p>
+            <p>Назва банку: АТ КБ «ПРИВАТБАНК»</p>
+        </section>
+    </main>
+
+</body>
+</html>

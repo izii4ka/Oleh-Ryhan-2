@@ -1,3 +1,4 @@
+/* ===== Базове скидання та змінні ===== */
 * {
     margin: 0;
     padding: 0;
@@ -6,13 +7,14 @@
 
 :root {
     --bg-main: #84d2cf;
-    --bg-card: rgba(255, 255, 255, 0.22);
+    --bg-card: rgba(255, 255, 255, 0.25);
     --btn-bg: #bceae7;
     --btn-hover: #a4dedb;
     --btn-copied: #6cb8b4;
     --text-main: #000000;
     --border-soft: rgba(0, 0, 0, 0.12);
     --border-dashed: rgba(0, 0, 0, 0.18);
+    --shadow-soft: 0 2px 6px rgba(0, 0, 0, 0.08);
 }
 
 body {
@@ -82,7 +84,7 @@ body {
     text-align: left;
 }
 
-/* ===== Секції з реквізитами ===== */
+/* ===== Картки з реквізитами ===== */
 .bank-section {
     background-color: var(--bg-card);
     border-radius: 12px;
@@ -111,8 +113,15 @@ body {
 }
 
 .field-label {
-    margin-top: 10px;
-    margin-bottom: 4px !important;
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+.currency-label {
+    display: inline-block;
+    min-width: 18px;
+    font-weight: bold;
+    font-size: 16px;
 }
 
 .copy-row {
@@ -120,6 +129,7 @@ body {
     flex-wrap: wrap;
     align-items: center;
     gap: 8px;
+    margin-bottom: 8px;
 }
 
 .divider {
@@ -140,7 +150,7 @@ body {
     border-top: 1px dashed var(--border-dashed);
 }
 
-/* ===== Кнопки-посилання ===== */
+/* ===== Великі кнопки-посилання та PayPal ===== */
 .links-container {
     display: flex;
     flex-direction: column;
@@ -148,61 +158,72 @@ body {
     margin: 24px 0 28px;
 }
 
-.link-btn,
-.copy-btn--full {
+.link-btn {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 100%;
+    min-height: 48px;
     background-color: var(--btn-bg);
     color: var(--text-main);
     text-decoration: none;
-    padding: 12px 16px;
+    padding: 12px 48px;
     border: none;
-    border-radius: 10px;
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
     font-size: 15px;
-    font-weight: 500;
+    font-weight: 600;
     position: relative;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.1s ease;
+    box-shadow: var(--shadow-soft);
+    transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
 }
 
-.link-btn:hover,
-.copy-btn--full:hover {
+.link-btn:hover {
     background-color: var(--btn-hover);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
 }
 
-.link-btn:active,
-.copy-btn--full:active {
-    transform: scale(0.99);
+.link-btn:active {
+    transform: scale(0.98);
 }
 
-.link-btn .icon,
-.copy-btn--full .icon {
+.link-btn .icon {
     position: absolute;
-    left: 20px;
-    font-size: 16px;
+    left: 18px;
+    font-size: 17px;
+    width: 20px;
+    text-align: center;
 }
 
-/* ===== Кнопки копіювання ===== */
+.link-btn.copied {
+    background-color: var(--btn-copied);
+    color: #000000;
+}
+
+/* ===== Кнопки копіювання реквізитів ===== */
 .copy-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
     padding: 8px 14px;
     font-size: 14px;
     font-family: Arial, sans-serif;
     font-weight: 500;
     color: var(--text-main);
     background-color: var(--btn-bg);
-    border: none;
+    border: 1px solid rgba(0, 0, 0, 0.08);
     border-radius: 8px;
     cursor: pointer;
     word-break: break-all;
     text-align: left;
     margin-bottom: 6px;
-    transition: background-color 0.2s ease, transform 0.1s ease;
+    transition: background-color 0.2s ease, transform 0.1s ease, border-color 0.2s ease;
 }
 
 .copy-btn:hover {
     background-color: var(--btn-hover);
+    border-color: rgba(0, 0, 0, 0.16);
 }
 
 .copy-btn:active {
@@ -211,9 +232,10 @@ body {
 
 .copy-btn.copied {
     background-color: var(--btn-copied);
+    border-color: rgba(0, 0, 0, 0.2);
 }
 
-/* Криптовалютні адреси */
+/* Кнопки криптовалют на всю ширину картки */
 .crypto-section .copy-btn {
     width: 100%;
 }
@@ -228,8 +250,12 @@ body {
         padding: 14px;
     }
 
-    .link-btn .icon,
-    .copy-btn--full .icon {
+    .link-btn {
+        padding: 12px 42px;
+        font-size: 14px;
+    }
+
+    .link-btn .icon {
         left: 14px;
     }
 }

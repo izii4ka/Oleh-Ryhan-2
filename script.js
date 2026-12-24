@@ -1,31 +1,21 @@
 function copyButtonText(button) {
-  // Захист від повторного натискання під час анімації
-  if (button.classList.contains('copied')) return;
+    // Якщо кнопка вже показує "Скопійовано!", не перезаписуємо її оригінальний текст
+    if (button.dataset.copying === 'true') return;
 
-  const textToCopy = button.innerText;
+    const originalHTML = button.innerHTML;
+    const textToCopy = button.dataset.copy || button.innerText.trim();
 
-  const showSuccess = () => {
-    button.classList.add('copied');
-    button.innerText = 'Скопійовано!';
-    setTimeout(() => {
-      button.classList.remove('copied');
-      button.innerText = textToCopy;
-    }, 1500);
-  };
+    navigator.clipboard.writeText(textToCopy).then(() => {
+        button.dataset.copying = 'true';
+        button.classList.add('copied');
+        button.textContent = 'Скопійовано!';
 
-  // Основний метод (працює на HTTPS)
-  if (navigator.clipboard && window.isSecureContext) {
-    navigator.clipboard.writeText(textToCopy).then(showSuccess).catch(err => {
-      console.error('Помилка копіювання: ', err);
+        setTimeout(() => {
+            button.classList.remove('copied');
+            button.innerHTML = originalHTML;
+            delete button.dataset.copying;
+        }, 1500);
+    }).catch(err => {
+        console.error('Не вдалося скопіювати текст:', err);
     });
-  } else {
-    // Запасний метод (працює при відкритті файлу напряму з комп'ютера)
-    const textArea = document.createElement('textarea');
-    textArea.value = textToCopy;
-    document.body.appendChild(textArea);
-    textArea.select();
-    document.execCommand('copy');
-    document.body.removeChild(textArea);
-    showSuccess();
-  }
 }

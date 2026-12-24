@@ -1,5 +1,5 @@
 function copyButtonText(button) {
-    // Якщо кнопка вже показує "Скопійовано!", не перезаписуємо її оригінальний текст
+    // Захист від повторного натискання під час показу "Скопійовано!"
     if (button.dataset.copying === 'true') return;
 
     const originalHTML = button.innerHTML;
@@ -8,7 +8,7 @@ function copyButtonText(button) {
     navigator.clipboard.writeText(textToCopy).then(() => {
         button.dataset.copying = 'true';
         button.classList.add('copied');
-        button.textContent = 'Скопійовано!';
+        button.innerHTML = '<i class="fa-solid fa-check"></i>&nbsp;Скопійовано!';
 
         setTimeout(() => {
             button.classList.remove('copied');
